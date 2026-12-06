@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, system-ui, sans-serif; color: #142641; background: #f3f6fb; font-synthesis: none; }
+body { margin: 0; }
+button, select, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .55; }
+:focus-visible { outline: 2px solid #2360c4; outline-offset: 3px; }
+h1, h2, p { margin: 0; }

@@ -1,0 +1,7 @@
+{
+  "name": "ops-monitor",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/start.mjs"
+  }
+}
